@@ -1,0 +1,790 @@
+{
+    "source_file": "home.txt",
+    "page_key": "home",
+    "images_extracted": [
+        "banner2.jpeg",
+        "banner1.jpeg",
+        "banner3.jpeg",
+        "Banner8.jpg",
+        "Banner9.jpg",
+        "banner4.jpeg",
+        "product15.jpg",
+        "product16.jpg",
+        "product18.jpg",
+        "product17.jpg",
+        "Amfori.jpg",
+        "Sedex.jpg"
+    ],
+    "structure": {
+        "id": 0,
+        "tag": "app-root",
+        "children": [
+            {
+                "id": 0,
+                "tag": "app-home",
+                "children": [
+                    {
+                        "id": 0,
+                        "tag": "div",
+                        "children": [
+                            {
+                                "id": 0,
+                                "tag": "h2",
+                                "children": [
+                                    {
+                                        "id": 0,
+                                        "tag": "text",
+                                        "content": "Welcome to ASK Handicrafts"
+                                    }
+                                ]
+                            },
+                            {
+                                "id": 1,
+                                "tag": "p",
+                                "children": [
+                                    {
+                                        "id": 0,
+                                        "tag": "text",
+                                        "content": "Discover the finest handcrafted products made with love and tradition. Our artisans bring unique designs to life, preserving culture and craftsmanship."
+                                    }
+                                ]
+                            },
+                            {
+                                "id": 2,
+                                "tag": "div",
+                                "children": [
+                                    {
+                                        "id": 0,
+                                        "tag": "p",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "text",
+                                                "content": "Since 1997, ASK Handicrafts Ltd. has been bringing Bangladesh’s traditional craftsmanship to the world. We create eco-friendly products—like rugs, baskets, bags, and hampers—from jute, seagrass, palm leaves, and recycled fabrics. With a skilled workforce of over 120 staff and nearly 3,000 village artisans, we combine sustainability, fair trade, and quality to deliver products that delight global customers while empowering local communities."
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": 1,
+                        "tag": "div",
+                        "children": [
+                            {
+                                "id": 0,
+                                "tag": "app-app-touch-slider",
+                                "children": [
+                                    {
+                                        "id": 0,
+                                        "tag": "div",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "div",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "img",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "id": 1,
+                                                        "tag": "div",
+                                                        "children": [
+                                                            {
+                                                                "id": 0,
+                                                                "tag": "span",
+                                                                "children": [
+                                                                    {
+                                                                        "id": 0,
+                                                                        "tag": "text",
+                                                                        "content": "ASK Handicrafts"
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "id": 1,
+                                                                "tag": "p",
+                                                                "children": [
+                                                                    {
+                                                                        "id": 0,
+                                                                        "tag": "text",
+                                                                        "content": "Factory"
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 1,
+                                                "tag": "div",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "img",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "id": 1,
+                                                        "tag": "div",
+                                                        "children": [
+                                                            {
+                                                                "id": 0,
+                                                                "tag": "span",
+                                                                "children": [
+                                                                    {
+                                                                        "id": 0,
+                                                                        "tag": "text",
+                                                                        "content": "ASK Handicrafts"
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "id": 1,
+                                                                "tag": "p",
+                                                                "children": [
+                                                                    {
+                                                                        "id": 0,
+                                                                        "tag": "text",
+                                                                        "content": "Banner"
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 2,
+                                                "tag": "div",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "img",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "id": 1,
+                                                        "tag": "div",
+                                                        "children": [
+                                                            {
+                                                                "id": 0,
+                                                                "tag": "span",
+                                                                "children": [
+                                                                    {
+                                                                        "id": 0,
+                                                                        "tag": "text",
+                                                                        "content": "Factory"
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "id": 1,
+                                                                "tag": "p",
+                                                                "children": [
+                                                                    {
+                                                                        "id": 0,
+                                                                        "tag": "text",
+                                                                        "content": "Workers working"
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 3,
+                                                "tag": "div",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "img",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "id": 1,
+                                                        "tag": "div",
+                                                        "children": [
+                                                            {
+                                                                "id": 0,
+                                                                "tag": "span",
+                                                                "children": [
+                                                                    {
+                                                                        "id": 0,
+                                                                        "tag": "text",
+                                                                        "content": "Products"
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "id": 1,
+                                                                "tag": "p",
+                                                                "children": [
+                                                                    {
+                                                                        "id": 0,
+                                                                        "tag": "text",
+                                                                        "content": "Unique handcrafted products"
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 4,
+                                                "tag": "div",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "img",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "id": 1,
+                                                        "tag": "div",
+                                                        "children": [
+                                                            {
+                                                                "id": 0,
+                                                                "tag": "span",
+                                                                "children": [
+                                                                    {
+                                                                        "id": 0,
+                                                                        "tag": "text",
+                                                                        "content": "Products"
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "id": 1,
+                                                                "tag": "p",
+                                                                "children": [
+                                                                    {
+                                                                        "id": 0,
+                                                                        "tag": "text",
+                                                                        "content": "Handcrafted products"
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 5,
+                                                "tag": "div",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "img",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "id": 1,
+                                                        "tag": "div",
+                                                        "children": [
+                                                            {
+                                                                "id": 0,
+                                                                "tag": "span",
+                                                                "children": [
+                                                                    {
+                                                                        "id": 0,
+                                                                        "tag": "text",
+                                                                        "content": "Factory"
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "id": 1,
+                                                                "tag": "p",
+                                                                "children": [
+                                                                    {
+                                                                        "id": 0,
+                                                                        "tag": "text",
+                                                                        "content": "Workers making products"
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": 2,
+                        "tag": "section",
+                        "children": [
+                            {
+                                "id": 0,
+                                "tag": "h2",
+                                "children": [
+                                    {
+                                        "id": 0,
+                                        "tag": "text",
+                                        "content": "Our History"
+                                    }
+                                ]
+                            },
+                            {
+                                "id": 1,
+                                "tag": "p",
+                                "children": [
+                                    {
+                                        "id": 0,
+                                        "tag": "text",
+                                        "content": "From humble beginnings to global recognition, ASK Handicrafts has walked a path rich in culture, empowerment, and purpose."
+                                    }
+                                ]
+                            },
+                            {
+                                "id": 2,
+                                "tag": "div",
+                                "children": [
+                                    {
+                                        "id": 0,
+                                        "tag": "p",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "text",
+                                                "content": "Founded in 1997, ASK Handicrafts Ltd. began with a vision to connect Bangladesh’s rich artisanal heritage to global markets. What started as a small initiative has grown into a prominent export-oriented company, employing over 90 in-house artisans and collaborating with thousands of village-based craftsmen."
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": 1,
+                                        "tag": "p",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "text",
+                                                "content": "Over the past 27 years, ASK has become synonymous with sustainable production, quality control, and social responsibility. Our factory in Mogra Kanda, Savar, spans over 25,000 sq. ft. and is equipped for quality inspection, packaging, and safe working conditions. Through initiatives in healthcare, maternal care, rehabilitation, and women’s empowerment, ASK Handicrafts has continually uplifted communities while delivering eco-friendly, high-quality products to international clients."
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": 3,
+                        "tag": "div",
+                        "children": [
+                            {
+                                "id": 0,
+                                "tag": "h2",
+                                "children": [
+                                    {
+                                        "id": 0,
+                                        "tag": "text",
+                                        "content": "Our Featured Products"
+                                    }
+                                ]
+                            },
+                            {
+                                "id": 1,
+                                "tag": "div",
+                                "children": [
+                                    {
+                                        "id": 0,
+                                        "tag": "div",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "img",
+                                                "children": []
+                                            },
+                                            {
+                                                "id": 1,
+                                                "tag": "h3",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "Jute Basket"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 2,
+                                                "tag": "p",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "Traditional clay design with modern durability."
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": 1,
+                                        "tag": "div",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "img",
+                                                "children": []
+                                            },
+                                            {
+                                                "id": 1,
+                                                "tag": "h3",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "Seagrass Basket"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 2,
+                                                "tag": "p",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "Elegance woven into every thread."
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": 2,
+                                        "tag": "div",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "img",
+                                                "children": []
+                                            },
+                                            {
+                                                "id": 1,
+                                                "tag": "h3",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "Date Palm Leaf Basket"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 2,
+                                                "tag": "p",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "Beautifully crafted by local artisans."
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": 3,
+                                        "tag": "div",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "img",
+                                                "children": []
+                                            },
+                                            {
+                                                "id": 1,
+                                                "tag": "h3",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "Oil Palm Leaf Basket"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 2,
+                                                "tag": "p",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "Beautifully crafted by local artisans."
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": 4,
+                        "tag": "section",
+                        "children": [
+                            {
+                                "id": 0,
+                                "tag": "h2",
+                                "children": [
+                                    {
+                                        "id": 0,
+                                        "tag": "text",
+                                        "content": "Our Memberships"
+                                    }
+                                ]
+                            },
+                            {
+                                "id": 1,
+                                "tag": "div",
+                                "children": [
+                                    {
+                                        "id": 0,
+                                        "tag": "span",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "text",
+                                                "content": "Bangladesh Handicrafts Manufacturing and Exporting Association"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": 1,
+                                        "tag": "span",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "text",
+                                                "content": "Crafts and Gift Ware Exporters Association"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": 2,
+                                        "tag": "span",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "text",
+                                                "content": "Dhaka Chamber of Commerce"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": 3,
+                                        "tag": "span",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "text",
+                                                "content": "Federation of Chamber of Commerce and Industry"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": 5,
+                        "tag": "section",
+                        "children": [
+                            {
+                                "id": 0,
+                                "tag": "h2",
+                                "children": [
+                                    {
+                                        "id": 0,
+                                        "tag": "text",
+                                        "content": "Our Fair Participations"
+                                    }
+                                ]
+                            },
+                            {
+                                "id": 1,
+                                "tag": "div",
+                                "children": [
+                                    {
+                                        "id": 0,
+                                        "tag": "div",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "div",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "Ambiente Fair"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 1,
+                                                "tag": "div",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "mat-icon",
+                                                        "children": [
+                                                            {
+                                                                "id": 0,
+                                                                "tag": "text",
+                                                                "content": "location_on"
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "id": 1,
+                                                        "tag": "text",
+                                                        "content": "Germany"
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": 1,
+                                        "tag": "div",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "div",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "Mega Show"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 1,
+                                                "tag": "div",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "mat-icon",
+                                                        "children": [
+                                                            {
+                                                                "id": 0,
+                                                                "tag": "text",
+                                                                "content": "location_on"
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "id": 1,
+                                                        "tag": "text",
+                                                        "content": "Hong Kong"
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": 2,
+                                        "tag": "div",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "div",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "Canton Fair"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 1,
+                                                "tag": "div",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "mat-icon",
+                                                        "children": [
+                                                            {
+                                                                "id": 0,
+                                                                "tag": "text",
+                                                                "content": "location_on"
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "id": 1,
+                                                        "tag": "text",
+                                                        "content": "China"
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": 6,
+                        "tag": "section",
+                        "children": [
+                            {
+                                "id": 0,
+                                "tag": "h2",
+                                "children": [
+                                    {
+                                        "id": 0,
+                                        "tag": "text",
+                                        "content": "Our Certification"
+                                    }
+                                ]
+                            },
+                            {
+                                "id": 1,
+                                "tag": "div",
+                                "children": [
+                                    {
+                                        "id": 0,
+                                        "tag": "div",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "img",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": 1,
+                                        "tag": "div",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "img",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

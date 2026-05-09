@@ -1,0 +1,50 @@
+{
+    "website_info": {
+        "title": "",
+        "description": ""
+    },
+    "slider_items": [
+        {
+            "id": 0,
+            "title": "",
+            "description": "",
+            "image_url": "https://www.askhandicrafts.com/assets/images/banner2.jpeg",
+            "local_path": "scraped_assets\\banner_0.jpeg"
+        },
+        {
+            "id": 1,
+            "title": "ASK Handicrafts",
+            "description": "Banner",
+            "image_url": "https://www.askhandicrafts.com/assets/images/banner1.jpeg",
+            "local_path": "scraped_assets\\banner_1.jpeg"
+        },
+        {
+            "id": 2,
+            "title": "Factory",
+            "description": "Workers working",
+            "image_url": "https://www.askhandicrafts.com/assets/images/banner3.jpeg",
+            "local_path": "scraped_assets\\banner_2.jpeg"
+        },
+        {
+            "id": 3,
+            "title": "Products",
+            "description": "Unique handcrafted products",
+            "image_url": "https://www.askhandicrafts.com/assets/images/Banner8.jpg",
+            "local_path": "scraped_assets\\banner_3.jpg"
+        },
+        {
+            "id": 4,
+            "title": "Products",
+            "description": "Handcrafted products",
+            "image_url": "https://www.askhandicrafts.com/assets/images/Banner9.jpg",
+            "local_path": "scraped_assets\\banner_4.jpg"
+        },
+        {
+            "id": 5,
+            "title": "Factory",
+            "description": "Workers making products",
+            "image_url": "https://www.askhandicrafts.com/assets/images/banner4.jpeg",
+            "local_path": "scraped_assets\\banner_5.jpeg"
+        }
+    ]
+}

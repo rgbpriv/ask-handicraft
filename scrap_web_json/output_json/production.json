@@ -1,0 +1,316 @@
+{
+    "source_file": "production.txt",
+    "page_key": "production",
+    "images_extracted": [
+        "product1.jpeg",
+        "product2.jpeg",
+        "product3.jpeg"
+    ],
+    "structure": {
+        "id": 0,
+        "tag": "app-root",
+        "children": [
+            {
+                "id": 0,
+                "tag": "app-app-production-center",
+                "children": [
+                    {
+                        "id": 0,
+                        "tag": "div",
+                        "children": [
+                            {
+                                "id": 0,
+                                "tag": "h1",
+                                "children": [
+                                    {
+                                        "id": 0,
+                                        "tag": "text",
+                                        "content": "Our Production Centers"
+                                    }
+                                ]
+                            },
+                            {
+                                "id": 1,
+                                "tag": "div",
+                                "children": [
+                                    {
+                                        "id": 0,
+                                        "tag": "div",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "img",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": 1,
+                                        "tag": "div",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "h2",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "Hajiganj Handicrafts"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 1,
+                                                "tag": "h4",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "Basket Unit"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 2,
+                                                "tag": "p",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "Hajiganj Handicrafts basket unit was set up in 1999 by MCC. It is situated in one of the underdeveloped villages in the Nilphamari district."
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 3,
+                                                "tag": "p",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "MCC started a couple of handicraft projects in this Northern part of Bangladesh in the 1970’s..."
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 4,
+                                                "tag": "p",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "The women weave baskets with kaisa grass, palm leaves, and recycled fabrics..."
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 5,
+                                                "tag": "p",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "Their colorful basket hampers have become excellent sellers in the US and Europe."
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 6,
+                                                "tag": "p",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "👩‍🌾 Regular: 30 | Seasonal: 96"
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "id": 2,
+                                "tag": "div",
+                                "children": [
+                                    {
+                                        "id": 0,
+                                        "tag": "div",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "img",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": 1,
+                                        "tag": "div",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "h2",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "Torulota Crafts"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 1,
+                                                "tag": "h4",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "Agailjara, Barisal"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 2,
+                                                "tag": "p",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "Torulota Crafts started in 2001 working on pathi grass products mixed with hemp twine..."
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 3,
+                                                "tag": "p",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "MCC partnered with a local NGO called Charity Foundation until 2006."
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 4,
+                                                "tag": "p",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "Now recovered, the unit creates crafts using pathi grass and other materials."
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 5,
+                                                "tag": "p",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "👩‍🌾 Regular: 15 | Seasonal: 17"
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "id": 3,
+                                "tag": "div",
+                                "children": [
+                                    {
+                                        "id": 0,
+                                        "tag": "div",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "img",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": 1,
+                                        "tag": "div",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "h2",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "Bagdha Enterprise"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 1,
+                                                "tag": "h4",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "Barisal District"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 2,
+                                                "tag": "p",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "Bagdha Enterprise started in 1982 to create employment for women in remote areas."
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 3,
+                                                "tag": "p",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "Initially, they made rope and twine from jute and hemp."
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 4,
+                                                "tag": "p",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "Later, wooden toy carving and bath mitt production began, which led to partnerships like with The Body Shop UK."
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 5,
+                                                "tag": "p",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "👩‍🌾 Regular: 45 | Seasonal: 158"
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

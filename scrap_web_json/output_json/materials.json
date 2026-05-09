@@ -1,0 +1,479 @@
+{
+    "source_file": "materials.txt",
+    "page_key": "materials",
+    "images_extracted": [
+        "jute.jpg",
+        "product6.jpeg",
+        "product3.jpeg",
+        "product2.jpeg",
+        "seagrass.jpg",
+        "product10.jpeg",
+        "product12.jpeg",
+        "product4.jpeg",
+        "palm.jpg",
+        "product7.jpeg",
+        "product8.jpeg"
+    ],
+    "structure": {
+        "id": 0,
+        "tag": "app-root",
+        "children": [
+            {
+                "id": 0,
+                "tag": "app-app-material-product-info",
+                "children": [
+                    {
+                        "id": 0,
+                        "tag": "div",
+                        "children": [
+                            {
+                                "id": 0,
+                                "tag": "h1",
+                                "children": [
+                                    {
+                                        "id": 0,
+                                        "tag": "text",
+                                        "content": "Explore Our Materials"
+                                    }
+                                ]
+                            },
+                            {
+                                "id": 1,
+                                "tag": "p",
+                                "children": [
+                                    {
+                                        "id": 0,
+                                        "tag": "text",
+                                        "content": "ASK Handicrafts supports various workshops, each specializing in different materials. Here is an overview of the materials we work with."
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": 1,
+                        "tag": "div",
+                        "children": [
+                            {
+                                "id": 0,
+                                "tag": "mat-card",
+                                "children": [
+                                    {
+                                        "id": 0,
+                                        "tag": "mat-card-header",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "div",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "mat-card-title",
+                                                        "children": [
+                                                            {
+                                                                "id": 0,
+                                                                "tag": "text",
+                                                                "content": "Jute"
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": 1,
+                                        "tag": "div",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "img",
+                                                "children": []
+                                            },
+                                            {
+                                                "id": 1,
+                                                "tag": "mat-card-content",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "p",
+                                                        "children": [
+                                                            {
+                                                                "id": 0,
+                                                                "tag": "text",
+                                                                "content": "Jute, Bangladesh’s golden fiber, is strong, durable, and eco-friendly. It is crafted into baskets, bags, rugs, and mats, combining traditional skill with modern design."
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": 2,
+                                        "tag": "div",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "h3",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "Our Products Made with Jute"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 1,
+                                                "tag": "div",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "div",
+                                                        "children": [
+                                                            {
+                                                                "id": 0,
+                                                                "tag": "img",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "id": 1,
+                                                                "tag": "p",
+                                                                "children": [
+                                                                    {
+                                                                        "id": 0,
+                                                                        "tag": "text",
+                                                                        "content": "Jute Mat"
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "id": 1,
+                                                        "tag": "div",
+                                                        "children": [
+                                                            {
+                                                                "id": 0,
+                                                                "tag": "img",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "id": 1,
+                                                                "tag": "p",
+                                                                "children": [
+                                                                    {
+                                                                        "id": 0,
+                                                                        "tag": "text",
+                                                                        "content": "Jute Basket"
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "id": 2,
+                                                        "tag": "div",
+                                                        "children": [
+                                                            {
+                                                                "id": 0,
+                                                                "tag": "img",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "id": 1,
+                                                                "tag": "p",
+                                                                "children": [
+                                                                    {
+                                                                        "id": 0,
+                                                                        "tag": "text",
+                                                                        "content": "Jute Bag"
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "id": 1,
+                                "tag": "mat-card",
+                                "children": [
+                                    {
+                                        "id": 0,
+                                        "tag": "mat-card-header",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "div",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "mat-card-title",
+                                                        "children": [
+                                                            {
+                                                                "id": 0,
+                                                                "tag": "text",
+                                                                "content": "Sea Grass"
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": 1,
+                                        "tag": "div",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "img",
+                                                "children": []
+                                            },
+                                            {
+                                                "id": 1,
+                                                "tag": "mat-card-content",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "p",
+                                                        "children": [
+                                                            {
+                                                                "id": 0,
+                                                                "tag": "text",
+                                                                "content": "Sea grass is a sustainable material used for mats, baskets, and décor items. Its natural texture and durability make it perfect for both functional and aesthetic purposes."
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": 2,
+                                        "tag": "div",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "h3",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "Our Products Made with Sea Grass"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 1,
+                                                "tag": "div",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "div",
+                                                        "children": [
+                                                            {
+                                                                "id": 0,
+                                                                "tag": "img",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "id": 1,
+                                                                "tag": "p",
+                                                                "children": [
+                                                                    {
+                                                                        "id": 0,
+                                                                        "tag": "text",
+                                                                        "content": "Seagrass Mats"
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "id": 1,
+                                                        "tag": "div",
+                                                        "children": [
+                                                            {
+                                                                "id": 0,
+                                                                "tag": "img",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "id": 1,
+                                                                "tag": "p",
+                                                                "children": [
+                                                                    {
+                                                                        "id": 0,
+                                                                        "tag": "text",
+                                                                        "content": "Seagrass Storage Box"
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "id": 2,
+                                                        "tag": "div",
+                                                        "children": [
+                                                            {
+                                                                "id": 0,
+                                                                "tag": "img",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "id": 1,
+                                                                "tag": "p",
+                                                                "children": [
+                                                                    {
+                                                                        "id": 0,
+                                                                        "tag": "text",
+                                                                        "content": "Seagrass Basket"
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "id": 2,
+                                "tag": "mat-card",
+                                "children": [
+                                    {
+                                        "id": 0,
+                                        "tag": "mat-card-header",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "div",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "mat-card-title",
+                                                        "children": [
+                                                            {
+                                                                "id": 0,
+                                                                "tag": "text",
+                                                                "content": "Palm Leaf"
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": 1,
+                                        "tag": "div",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "img",
+                                                "children": []
+                                            },
+                                            {
+                                                "id": 1,
+                                                "tag": "mat-card-content",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "p",
+                                                        "children": [
+                                                            {
+                                                                "id": 0,
+                                                                "tag": "text",
+                                                                "content": "Oil palm leaf products are natural and lightweight, ideal for decorative items and home accessories. Each piece reflects the artisan’s craftsmanship and attention to detail."
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": 2,
+                                        "tag": "div",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "h3",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "Our Products Made with Palm Leaf"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 1,
+                                                "tag": "div",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "div",
+                                                        "children": [
+                                                            {
+                                                                "id": 0,
+                                                                "tag": "img",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "id": 1,
+                                                                "tag": "p",
+                                                                "children": [
+                                                                    {
+                                                                        "id": 0,
+                                                                        "tag": "text",
+                                                                        "content": "Palm Leaf Ornament"
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "id": 1,
+                                                        "tag": "div",
+                                                        "children": [
+                                                            {
+                                                                "id": 0,
+                                                                "tag": "img",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "id": 1,
+                                                                "tag": "p",
+                                                                "children": [
+                                                                    {
+                                                                        "id": 0,
+                                                                        "tag": "text",
+                                                                        "content": "Palm Leaf Basket"
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

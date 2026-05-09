@@ -1,0 +1,313 @@
+{
+    "source_file": "about.txt",
+    "page_key": "about",
+    "images_extracted": [
+        "dedicatedworker.png",
+        "quality.png",
+        "deadline.png",
+        "certification.png"
+    ],
+    "structure": {
+        "id": 0,
+        "tag": "app-root",
+        "children": [
+            {
+                "id": 0,
+                "tag": "app-app-about-us",
+                "children": [
+                    {
+                        "id": 0,
+                        "tag": "section",
+                        "children": [
+                            {
+                                "id": 0,
+                                "tag": "h2",
+                                "children": [
+                                    {
+                                        "id": 0,
+                                        "tag": "text",
+                                        "content": "About Us"
+                                    }
+                                ]
+                            },
+                            {
+                                "id": 1,
+                                "tag": "div",
+                                "children": [
+                                    {
+                                        "id": 0,
+                                        "tag": "p",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "text",
+                                                "content": "ASK Handicrafts Ltd., established in 1997, is a leading 100% export-oriented handicraft manufacturer based in Dhaka, Bangladesh. We specialize in eco-friendly products crafted from jute, seagrass, oil palm leaves, rattan, and recycled sari fabric. Our diverse product range includes hampers, rugs, placemats, doormats, baskets, bags, flower tops, and more.With over 120 staff members and a network of nearly 3,000 skilled village-based artisans, ASK Handicrafts combines traditional craftsmanship with modern production standards. Committed to fair trade,sustainability, and artisan welfare, we ensure high-quality, innovative, andtimely products that meet international expectations while empowering local communities."
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "id": 2,
+                                "tag": "div",
+                                "children": [
+                                    {
+                                        "id": 0,
+                                        "tag": "div",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "img",
+                                                "children": []
+                                            },
+                                            {
+                                                "id": 1,
+                                                "tag": "h4",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "Quality Products"
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": 1,
+                                        "tag": "div",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "img",
+                                                "children": []
+                                            },
+                                            {
+                                                "id": 1,
+                                                "tag": "h4",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "100% Compliance"
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": 2,
+                                        "tag": "div",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "img",
+                                                "children": []
+                                            },
+                                            {
+                                                "id": 1,
+                                                "tag": "h4",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "On-Time Delivery"
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": 3,
+                                        "tag": "div",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "img",
+                                                "children": []
+                                            },
+                                            {
+                                                "id": 1,
+                                                "tag": "h4",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "Certifications"
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "id": 3,
+                                "tag": "div",
+                                "children": [
+                                    {
+                                        "id": 0,
+                                        "tag": "div",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "h3",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "Our Mission"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 1,
+                                                "tag": "p",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "To create high-quality, eco-friendly handicrafts that celebrate Bangladesh’s rich artisanal heritage while promoting sustainable production, fair trade, and the well-being of our artisans and communities."
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": 1,
+                                        "tag": "div",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "h3",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "Our Vision"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 1,
+                                                "tag": "p",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "text",
+                                                        "content": "To be a globally recognized leader in handicraft exports, setting the standard for innovation, sustainability, and social responsibility, while empowering local artisans and preserving traditional craftsmanship for future generations."
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "id": 4,
+                                "tag": "div",
+                                "children": [
+                                    {
+                                        "id": 0,
+                                        "tag": "h3",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "text",
+                                                "content": "Our Achievements"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": 1,
+                                        "tag": "div",
+                                        "children": [
+                                            {
+                                                "id": 0,
+                                                "tag": "div",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "h4",
+                                                        "children": [
+                                                            {
+                                                                "id": 0,
+                                                                "tag": "text",
+                                                                "content": "Trade Fairs"
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "id": 1,
+                                                        "tag": "p",
+                                                        "children": [
+                                                            {
+                                                                "id": 0,
+                                                                "tag": "text",
+                                                                "content": "45"
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 1,
+                                                "tag": "div",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "h4",
+                                                        "children": [
+                                                            {
+                                                                "id": 0,
+                                                                "tag": "text",
+                                                                "content": "Export Countries"
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "id": 1,
+                                                        "tag": "p",
+                                                        "children": [
+                                                            {
+                                                                "id": 0,
+                                                                "tag": "text",
+                                                                "content": "12"
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "id": 2,
+                                                "tag": "div",
+                                                "children": [
+                                                    {
+                                                        "id": 0,
+                                                        "tag": "h4",
+                                                        "children": [
+                                                            {
+                                                                "id": 0,
+                                                                "tag": "text",
+                                                                "content": "Memberships"
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "id": 1,
+                                                        "tag": "p",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}
